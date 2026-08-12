@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보 처리방침 | 마커블</title>
+<meta name="description" content="마커블(Markable)의 개인정보 수집·이용·보유·파기 및 이용자 권리에 관한 처리방침입니다.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="개인정보 처리방침 | 마커블">
+<meta property="og:description" content="마커블(Markable)의 개인정보 수집·이용·보유·파기 및 이용자 권리에 관한 처리방침입니다.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --paper:#ffffff;
+    --surface:#f3f5f8;
+    --ink:#14181f;
+    --ink-soft:#4a525e;
+    --ink-faint:#7b8593;
+    --rule:#e3e7ec;
+    --rule-strong:#cdd4dd;
+    --accent:#1b45c8;
+    --accent-soft:#eaeffc;
+    --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",system-ui,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Noto Sans Mono",monospace;
+  }
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--surface);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.85;
+    letter-spacing:-0.011em;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+  }
+  @media (prefers-reduced-motion:no-preference){
+    html{scroll-behavior:smooth}
+  }
+
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+  a:hover{border-bottom-color:var(--accent)}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+  .skip{position:absolute;left:-9999px;top:0}
+  .skip:focus{left:12px;top:12px;z-index:99;background:var(--paper);padding:.5rem .9rem;border:1px solid var(--accent)}
+
+  .sheet{
+    max-width:1040px;
+    margin:0 auto;
+    background:var(--paper);
+    border-left:1px solid var(--rule);
+    border-right:1px solid var(--rule);
+    padding:0 clamp(1.25rem,5vw,4rem) 4rem;
+  }
+
+  /* ── 문서 헤더 ───────────────────────────── */
+  .masthead{padding:clamp(2.5rem,6vw,4.5rem) 0 1.75rem}
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:.72rem;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--ink-faint);
+    margin:0 0 1.1rem;
+  }
+  .eyebrow b{color:var(--accent);font-weight:600}
+  h1{
+    margin:0;
+    font-size:clamp(1.8rem,5vw,2.5rem);
+    line-height:1.3;
+    font-weight:800;
+    letter-spacing:-0.035em;
+  }
+  .lede{margin:.9rem 0 0;color:var(--ink-soft);max-width:44em}
+
+  .meta{
+    margin-top:2rem;
+    border-top:1px solid var(--ink);
+    border-bottom:1px solid var(--rule);
+    display:flex;
+    flex-wrap:wrap;
+    gap:.25rem 2.5rem;
+    padding:.85rem 0;
+    align-items:center;
+  }
+  .meta-item{display:flex;gap:.6rem;align-items:baseline;font-size:.85rem}
+  .meta-item dt{
+    font-family:var(--mono);
+    font-size:.68rem;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--ink-faint);
+    margin:0;
+  }
+  .meta-item dd{margin:0;font-weight:600}
+  .print-btn{
+    margin-left:auto;
+    font-family:var(--mono);
+    font-size:.72rem;
+    letter-spacing:.06em;
+    color:var(--ink-soft);
+    background:none;
+    border:1px solid var(--rule-strong);
+    border-radius:2px;
+    padding:.4rem .75rem;
+    cursor:pointer;
+  }
+  .print-btn:hover{border-color:var(--ink);color:var(--ink)}
+
+  /* ── 본문 레이아웃 ───────────────────────── */
+  .layout{display:grid;grid-template-columns:1fr;gap:2.5rem}
+  @media (min-width:900px){
+    .layout{grid-template-columns:11.5rem 1fr;gap:3.5rem}
+  }
+
+  .index{padding-top:2.5rem}
+  @media (min-width:900px){
+    .index{position:sticky;top:2rem;align-self:start;max-height:calc(100vh - 4rem);overflow:auto}
+  }
+  .index h2{
+    font-family:var(--mono);
+    font-size:.68rem;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--ink-faint);
+    margin:0 0 .9rem;
+    font-weight:500;
+  }
+  .index ol{list-style:none;margin:0;padding:0;columns:2;column-gap:1.25rem}
+  @media (min-width:900px){.index ol{columns:1}}
+  .index li{margin:0 0 .1rem;break-inside:avoid}
+  .index a{
+    display:block;
+    font-size:.82rem;
+    line-height:1.5;
+    padding:.25rem 0 .25rem .7rem;
+    color:var(--ink-soft);
+    border:0;
+    border-left:2px solid transparent;
+  }
+  .index a:hover{color:var(--ink)}
+  .index a[aria-current="true"]{color:var(--accent);border-left-color:var(--accent);font-weight:600}
+
+  /* ── 조문 ───────────────────────────────── */
+  .doc{min-width:0}
+  .article{
+    display:grid;
+    grid-template-columns:1fr;
+    padding:2.25rem 0 .5rem;
+    border-top:1px solid var(--rule);
+    scroll-margin-top:1.5rem;
+  }
+  .article:first-of-type{border-top:0;padding-top:1rem}
+  @media (min-width:640px){
+    .article{grid-template-columns:5.5rem 1fr;column-gap:1.75rem}
+  }
+  .art-num{
+    font-family:var(--mono);
+    font-size:.8rem;
+    font-weight:600;
+    letter-spacing:.02em;
+    color:var(--accent);
+    padding-top:.35rem;
+  }
+  .art-body{min-width:0}
+  .art-body h3{
+    margin:0 0 .75rem;
+    font-size:1.1rem;
+    font-weight:700;
+    letter-spacing:-0.02em;
+    line-height:1.5;
+  }
+  .art-body p{margin:0 0 .85rem}
+  .art-body > :last-child{margin-bottom:0}
+
+  /* 항(①②③) */
+  .clauses{list-style:none;margin:0;padding:0}
+  .clauses > li{display:flex;gap:.55rem;margin-bottom:.85rem}
+  .clauses > li::before{
+    content:attr(data-mark);
+    flex:none;
+    color:var(--accent);
+    font-weight:600;
+    line-height:1.85;
+  }
+  .clauses > li > div{min-width:0}
+  .clauses > li p{margin:0 0 .5rem}
+  .clauses > li > div > :last-child{margin-bottom:0}
+
+  /* 소제목(□) */
+  .subhead{
+    display:flex;
+    align-items:center;
+    gap:.5rem;
+    margin:1.75rem 0 .7rem;
+    font-size:.82rem;
+    font-weight:700;
+    letter-spacing:.02em;
+    color:var(--ink);
+  }
+  .subhead::before{
+    content:"";
+    width:7px;height:7px;
+    flex:none;
+    border:1.5px solid var(--accent);
+  }
+  .subhead::after{content:"";flex:1;height:1px;background:var(--rule)}
+  .art-body > .subhead:first-child{margin-top:0}
+
+  /* 항목 목록 */
+  .items{list-style:none;margin:0 0 .85rem;padding:0}
+  .items li{position:relative;padding-left:1rem;margin-bottom:.4rem}
+  .items li::before{
+    content:"";
+    position:absolute;left:0;top:.85em;
+    width:5px;height:1px;background:var(--rule-strong);
+  }
+  .items strong{font-weight:700}
+
+  /* 정의형 표 */
+  .spec{
+    margin:0 0 .85rem;
+    border-top:1px solid var(--rule);
+  }
+  .spec > div{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:0 1.25rem;
+    padding:.7rem 0;
+    border-bottom:1px solid var(--rule);
+  }
+  @media (min-width:560px){
+    .spec > div{grid-template-columns:9.5rem 1fr}
+  }
+  .spec dt{
+    font-size:.85rem;
+    font-weight:700;
+    color:var(--ink);
+    line-height:1.7;
+    padding-top:.1rem;
+  }
+  .spec dd{margin:0;color:var(--ink-soft)}
+  .spec .tag{
+    display:inline-block;
+    font-family:var(--mono);
+    font-size:.62rem;
+    letter-spacing:.08em;
+    color:var(--accent);
+    background:var(--accent-soft);
+    padding:.1rem .35rem;
+    border-radius:2px;
+    vertical-align:.12em;
+    margin-left:.35rem;
+  }
+
+  .note{
+    margin:.85rem 0;
+    padding:.75rem 1rem;
+    background:var(--surface);
+    border-left:2px solid var(--rule-strong);
+    font-size:.88rem;
+    color:var(--ink-soft);
+    line-height:1.75;
+  }
+
+  /* 책임자 카드 */
+  .officer{
+    margin:.25rem 0 0;
+    border:1px solid var(--rule-strong);
+    padding:1.1rem 1.25rem;
+  }
+  .officer dl{margin:0;display:grid;grid-template-columns:4.5rem 1fr;gap:.35rem 1rem}
+  .officer dt{
+    font-family:var(--mono);
+    font-size:.68rem;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--ink-faint);
+    padding-top:.42em;
+  }
+  .officer dd{margin:0;font-weight:600}
+
+  /* 푸터 */
+  .colophon{
+    margin-top:3.5rem;
+    padding-top:1.25rem;
+    border-top:1px solid var(--ink);
+    display:flex;
+    flex-wrap:wrap;
+    gap:.4rem 1.5rem;
+    justify-content:space-between;
+    font-size:.8rem;
+    color:var(--ink-faint);
+  }
+  .colophon .mono{font-family:var(--mono);letter-spacing:.04em}
+
+  /* 인쇄 */
+  @media print{
+    body{background:#fff;font-size:10.5pt;line-height:1.6}
+    .sheet{max-width:none;border:0;padding:0}
+    .index,.print-btn{display:none}
+    .layout{display:block}
+    .article{break-inside:avoid;padding-top:1.1rem}
+    .note,.officer{background:#fff}
+    a{color:inherit;border:0}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#doc">본문 바로가기</a>
+
+<div class="sheet">
+
+  <header class="masthead">
+    <p class="eyebrow">마커블 <b>MARKABLE</b> · 개인정보 처리방침</p>
+    <h1>개인정보 처리방침</h1>
+    <p class="lede">마커블은 이용자의 개인정보를 소중히 다룹니다. 어떤 정보를 어떤 목적으로 수집하고, 얼마 동안 보관하며, 이용자가 어떤 권리를 행사할 수 있는지 아래와 같이 안내합니다.</p>
+
+    <dl class="meta">
+      <div class="meta-item"><dt>시행일</dt><dd>2026. 8. 12.</dd></div>
+      <div class="meta-item"><dt>처리자</dt><dd>마커블(Markable)</dd></div>
+      <div class="meta-item"><dt>보호책임자</dt><dd>박세준 대표 변리사</dd></div>
+      <button class="print-btn" type="button" onclick="window.print()">인쇄 / PDF 저장</button>
+    </dl>
+  </header>
+
+  <div class="layout">
+
+    <nav class="index" aria-label="조문 색인">
+      <h2>조문 색인</h2>
+      <ol>
+        <li><a href="#art1">제1조 총칙</a></li>
+        <li><a href="#art2">제2조 수집 및 이용</a></li>
+        <li><a href="#art3">제3조 고유식별정보</a></li>
+        <li><a href="#art4">제4조 동의 거부 권한</a></li>
+        <li><a href="#art5">제5조 제3자 제공</a></li>
+        <li><a href="#art6">제6조 동의 철회</a></li>
+        <li><a href="#art7">제7조 파기</a></li>
+        <li><a href="#art8">제8조 보호 대책</a></li>
+        <li><a href="#art9">제9조 권리와 의무</a></li>
+        <li><a href="#art10">제10조 보호책임자</a></li>
+        <li><a href="#art11">제11조 광고성 정보</a></li>
+        <li><a href="#art12">제12조 열람·수정</a></li>
+      </ol>
+    </nav>
+
+    <main class="doc" id="doc">
+
+      <!-- 제1조 -->
+      <section class="article" id="art1">
+        <div class="art-num">제 1 조</div>
+        <div class="art-body">
+          <h3>총칙</h3>
+          <ol class="clauses">
+            <li data-mark="①"><div><p>본 방침상 ‘개인정보’란 생존하는 개인에 관한 정보로서 당해 정보에 포함되어 있는 성명, 연락처 등의 사항에 의하여 당해 개인을 식별할 수 있는 정보(당해 정보만으로는 특정 개인을 식별할 수 없더라도 다른 정보와 용이하게 결합하여 식별할 수 있는 것을 포함합니다)를 말합니다.</p></div></li>
+            <li data-mark="②"><div><p>마커블(이하 ‘회사’)은 이용자의 개인정보 보호를 중요시하며, 『개인정보 보호법』 등 관련 법령 및 개인정보보호위원회가 제정한 지침을 준수하고 있습니다.</p></div></li>
+            <li data-mark="③"><div><p>회사는 개인정보 처리방침을 랜딩페이지 화면에 공개함으로써 이용자가 언제나 용이하게 확인하실 수 있도록 조치하고 있습니다.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 제2조 -->
+      <section class="article" id="art2">
+        <div class="art-num">제 2 조</div>
+        <div class="art-body">
+          <h3>개인정보의 수집 및 이용에 관한 사항</h3>
+          <p>회사는 「개인정보 보호법」에 따라 이용자의 정보를 다음과 같이 수집·이용하고자 합니다.</p>
+
+          <p class="subhead">개인정보의 수집 및 이용 목적</p>
+          <dl class="spec">
+            <div>
+              <dt>상담 및 서비스 제공</dt>
+              <dd>서비스 이용 상담, 견적 안내, 마커블 교육 제공 등</dd>
+            </div>
+            <div>
+              <dt>고유 업무 수행</dt>
+              <dd>특허/상표 출원 대리, 출원인 코드 부여 등 법령에 따른 위임사무 처리</dd>
+            </div>
+            <div>
+              <dt>마케팅 및 광고</dt>
+              <dd>신규 서비스 안내, 맞춤형 서비스 제공, 이벤트 정보 전달</dd>
+            </div>
+          </dl>
+
+          <p class="subhead">수집·이용할 개인정보의 내용</p>
+          <dl class="spec">
+            <div>
+              <dt>필수 수집 항목</dt>
+              <dd>성명, 연락처(휴대전화번호), 전자우편주소, 주소</dd>
+            </div>
+            <div>
+              <dt>고유식별정보<span class="tag">위임사무 한정</span></dt>
+              <dd>주민등록번호 <span style="color:var(--ink-faint)">— 출원 대리 등 위임사무를 진행하는 경우에만 수집합니다.</span></dd>
+            </div>
+            <div>
+              <dt>자동 생성정보 등</dt>
+              <dd>IP Address, 쿠키, 방문 일시, 서비스 이용 기록, 기기정보, 웹사이트 방문 경로 등</dd>
+            </div>
+          </dl>
+          <p class="note">법인명, 법인주소 등 법인등기부에 공개되어 있는 정보는 법인에 관한 정보로서 개인정보에 포함되지 않습니다.</p>
+
+          <p class="subhead">개인정보의 보유 및 이용 기간</p>
+          <dl class="spec">
+            <div>
+              <dt>마케팅 및 상담</dt>
+              <dd>수집·이용 동의일로부터 1년 (또는 이용자의 마케팅 정보 수신 동의 철회 시까지)</dd>
+            </div>
+            <div>
+              <dt>위임사무<br><span style="font-weight:400;color:var(--ink-faint);font-size:.9em">(주민등록번호 등)</span></dt>
+              <dd>위임사무 최종 완료일로부터 관련 법령이 정하는 보존 기간까지</dd>
+            </div>
+          </dl>
+          <p class="note">삭제 요청 시 보유 기간이 경과하지 않은 개인정보라도 지체 없이 파기합니다. 단, 관련 법령에 따라 보존할 필요성이 있는 경우 해당 법령에서 정한 기간 동안 보관합니다.</p>
+        </div>
+      </section>
+
+      <!-- 제3조 -->
+      <section class="article" id="art3">
+        <div class="art-num">제 3 조</div>
+        <div class="art-body">
+          <h3>고유식별정보의 처리</h3>
+          <p>회사는 특허청 출원 대리 등 관계 법령(특허법 등)에 따라 위임받은 사무를 수행하기 위해 불가피한 경우, 「개인정보 보호법」 제24조에 따라 이용자의 고유식별정보(주민등록번호)를 처리할 수 있습니다. 수집된 주민등록번호는 해당 위임사무 목적 외의 다른 용도(마케팅 등)로는 절대 사용되지 않습니다.</p>
+        </div>
+      </section>
+
+      <!-- 제4조 -->
+      <section class="article" id="art4">
+        <div class="art-num">제 4 조</div>
+        <div class="art-body">
+          <h3>개인정보의 수집, 이용 동의 거부 권한</h3>
+          <p>이용자는 위와 같이 회사가 개인정보를 수집, 이용하는 데 동의를 거부할 권리가 있습니다. 그러나 동의를 거부할 경우 관련 상담, 위임 사무 처리 및 맞춤형 서비스 제공이 제한될 수 있습니다.</p>
+        </div>
+      </section>
+
+      <!-- 제5조 -->
+      <section class="article" id="art5">
+        <div class="art-num">제 5 조</div>
+        <div class="art-body">
+          <h3>개인정보의 제공에 관한 사항</h3>
+          <p>회사는 이용자의 정보를 고지한 범위 내에서 사용하며, 동 범위를 초과하여 사용하거나 타인 또는 타 기업, 기관에 제공하지 않습니다. 다만 다음의 경우에는 개인정보를 처리할 수 있습니다.</p>
+          <ul class="items">
+            <li>특허청 등 국가기관에 출원 등 위임업무를 진행하는 경우</li>
+            <li>이용자가 사전에 제3자 제공 및 공개에 동의한 경우</li>
+            <li>기타 법령 등에 의해 제공이 요구되는 경우</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 제6조 -->
+      <section class="article" id="art6">
+        <div class="art-num">제 6 조</div>
+        <div class="art-body">
+          <h3>개인정보의 수집, 이용, 제공에 대한 동의 철회</h3>
+          <ol class="clauses">
+            <li data-mark="①"><div><p>개인정보의 수집, 이용, 제공에 대해 동의하신 내용을 이용자는 언제든지 철회하실 수 있습니다. 동의 철회는 개인정보 보호책임자에게 서면, 전화, E-mail 등으로 연락하시면 즉시 개인정보를 기술적으로 재생할 수 없도록 삭제하며, 해당 관리자가 확인토록 합니다.</p></div></li>
+            <li data-mark="②"><div><p>회사는 개인정보의 수집에 대한 동의를 쉽게 철회할 수 있도록 필요한 조치를 취하겠습니다.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 제7조 -->
+      <section class="article" id="art7">
+        <div class="art-num">제 7 조</div>
+        <div class="art-body">
+          <h3>개인정보의 파기절차 및 파기방법</h3>
+          <ol class="clauses">
+            <li data-mark="①"><div>
+              <p>이용자의 개인정보는 정해진 보유 기간이 종료되었거나 동의 철회 시 지체 없이 파기됩니다.</p>
+              <dl class="spec">
+                <div>
+                  <dt>파기절차</dt>
+                  <dd>목적이 달성된 정보는 별도의 공간(또는 파일)으로 옮겨져 일정 기간 저장된 후 파기됩니다. 별도로 옮겨진 개인정보는 법률에 의한 경우가 아니고서는 보유 이외의 다른 목적으로 이용되지 않습니다.</dd>
+                </div>
+                <div>
+                  <dt>파기방법</dt>
+                  <dd>종이에 출력된 개인정보는 분쇄기로 분쇄하거나 소각을 통하여 파기합니다. 전자적 파일 형태의 정보는 기록을 재생할 수 없는 기술적 방법을 사용하여 삭제합니다.</dd>
+                </div>
+              </dl>
+            </div></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 제8조 -->
+      <section class="article" id="art8">
+        <div class="art-num">제 8 조</div>
+        <div class="art-body">
+          <h3>개인정보보호를 위한 기술 및 관리 대책</h3>
+          <ol class="clauses">
+            <li data-mark="①"><div>
+              <p><strong>기술적 대책</strong></p>
+              <p>이용자의 개인정보는 파일 및 전송 데이터를 암호화하거나 파일 잠금기능(Lock)을 사용하여 중요한 데이터는 별도 보안기능을 통해 보호되고 있습니다.</p>
+            </div></li>
+            <li data-mark="②"><div>
+              <p><strong>관리적 대책</strong></p>
+              <p>회사는 개인정보에 대한 접근권한을 업무 담당자, 개인정보 보호책임자 등 최소한의 인원으로 제한하고 있습니다.</p>
+              <p class="note">단, 이용자 본인의 부주의로 인해 발생한 개인정보(아이디, 비밀번호 등) 유출 문제에 대하여 회사는 책임을 지지 않습니다.</p>
+            </div></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 제9조 -->
+      <section class="article" id="art9">
+        <div class="art-num">제 9 조</div>
+        <div class="art-body">
+          <h3>이용자의 권리와 의무</h3>
+          <ol class="clauses">
+            <li data-mark="①"><div><p>이용자는 자신의 개인정보를 최신의 상태로 정확하게 입력하여 주시기 바랍니다. 부정확한 정보 입력이나 타인 정보 도용으로 인해 발생하는 사고의 책임은 이용자에게 있습니다.</p></div></li>
+            <li data-mark="②"><div>
+              <p>개인정보 침해에 대한 신고나 상담이 필요하신 경우에는 아래 기관에 문의하시기 바랍니다.</p>
+              <dl class="spec">
+                <div>
+                  <dt>개인정보침해<br>신고센터</dt>
+                  <dd>(국번없이) <a href="tel:118">118</a> · <a href="https://privacy.kisa.or.kr" target="_blank" rel="noopener">privacy.kisa.or.kr</a></dd>
+                </div>
+                <div>
+                  <dt>경찰청<br>사이버수사국</dt>
+                  <dd>(국번없이) <a href="tel:182">182</a> · <a href="https://ecrm.cyber.go.kr" target="_blank" rel="noopener">ecrm.cyber.go.kr</a></dd>
+                </div>
+              </dl>
+            </div></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 제10조 -->
+      <section class="article" id="art10">
+        <div class="art-num">제 10 조</div>
+        <div class="art-body">
+          <h3>개인정보 보호책임자 및 담당자</h3>
+          <div class="officer">
+            <dl>
+              <dt>성명</dt><dd>박세준</dd>
+              <dt>직책</dt><dd>대표 변리사</dd>
+              <dt>전화</dt><dd><a href="tel:07041381116">070-4138-1116</a></dd>
+              <dt>이메일</dt><dd><a href="mailto:sjpark@markable.co.kr">sjpark@markable.co.kr</a></dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- 제11조 -->
+      <section class="article" id="art11">
+        <div class="art-num">제 11 조</div>
+        <div class="art-body">
+          <h3>광고성 정보 전송</h3>
+          <p>회사는 온라인 마케팅을 위해 광고성 정보를 전자우편 등으로 전송하는 경우, 제목란 처음에 “(광고)” 문구를 표시하고 본문란에 수신거부 의사표시를 할 수 있는 명칭, 전자우편 주소, 전화번호 및 수신거부 방법을 명시합니다.</p>
+        </div>
+      </section>
+
+      <!-- 제12조 -->
+      <section class="article" id="art12">
+        <div class="art-num">제 12 조</div>
+        <div class="art-body">
+          <h3>개인정보의 열람, 수정 등</h3>
+          <p>이용자는 아래 이메일로 개인정보 열람, 수정, 삭제 등의 권리 행사를 요청하실 수 있습니다.</p>
+          <dl class="spec">
+            <div>
+              <dt>접수 이메일</dt>
+              <dd><a href="mailto:team@markable.co.kr">team@markable.co.kr</a></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <footer class="colophon">
+        <span>마커블(Markable) · 대표 변리사 박세준</span>
+        <span class="mono">시행일 2026. 8. 12.</span>
+      </footer>
+
+    </main>
+  </div>
+</div>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.index a'));
+  var sections = links
+    .map(function (a) { return document.querySelector(a.getAttribute('href')); })
+    .filter(Boolean);
+  if (!('IntersectionObserver' in window) || !sections.length) return;
+
+  var visible = new Set();
+
+  function highlight() {
+    var current = sections.find(function (s) { return visible.has(s.id); });
+    links.forEach(function (a) {
+      var on = current && a.getAttribute('href') === '#' + current.id;
+      if (on) { a.setAttribute('aria-current', 'true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { visible.add(e.target.id); }
+      else { visible.delete(e.target.id); }
+    });
+    highlight();
+  }, { rootMargin: '-10% 0px -70% 0px', threshold: 0 });
+
+  sections.forEach(function (s) { io.observe(s); });
+})();
+</script>
+</body>
+</html>
